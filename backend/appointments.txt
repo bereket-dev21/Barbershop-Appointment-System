@@ -1,0 +1,8 @@
+BARBERSHOP APPOINTMENT RECORD
+-----------------------------
+Customer: Abebe Kebede
+Barber: Test Barber
+Service: Haircut
+Date: 2026-12-05
+Time: 10:00 AM
+Status: CONFIRMED
